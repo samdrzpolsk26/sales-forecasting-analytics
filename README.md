@@ -1,101 +1,38 @@
-# Sales Analysis & Income Prediction
+# Sales Forecasting Analytics for Small Businesses
 
-## 📈 Project Overview
+> **Problem:** small retailers and service businesses plan stock, staff and cash flow by intuition, then get surprised by seasonality and slow months.
+>
+> **For whom:** SMEs that have sales history in Excel, a POS or an ERP and want a clear forecast plus a dashboard they can actually read.
+>
+> **What this demonstrates:** sales EDA, seasonality and trend analysis, regression models (Linear Regression, Random Forest, XGBoost) for revenue forecasting, and business-readable reporting of KPIs.
+>
+> **Honest scope:** portfolio notebook on a sample retail dataset. It makes no accuracy claims for your business — forecast quality depends on your data history and is validated on your data before any decision.
+>
+> **Hire me on Fiverr** — data / Power BI packages from **150 USD**: https://www.fiverr.com/samrdzv1/design-clean-and-interactive-power-bi-dashboards-for-your-business
 
-Welcome to the **Sales Analysis and Income Prediction** project!  
-This repository presents a full data science workflow focused on analyzing and forecasting sales for a commercial retail store. By leveraging industry-standard analytics and machine learning tools, it demonstrates applied know-how both in business analysis and predictive modeling—essential qualities for recruiter evaluation.
+---
 
-> **Business Challenge**:  
-> *How can stores forecast sales and future revenue, optimize inventory, and make data-driven decisions? This project answers those questions, transforming historical sales data into actionable forecasts and insights.*
+## What the notebook does
 
-## 🚀 Features & Deliverables
+- Cleans and explores retail sales data: top months, products and peak hours
+- Builds and compares regression models for next-period revenue forecasting
+- Visualises monthly/weekly trends and seasonality
+- Ends with practical recommendations for stock and marketing planning
 
-- **End-to-End Sales Analysis:**  
-  Clean, explore, and visualize retail sales data to uncover key trends and seasonality.
-- **Predictive Modeling:**  
-  Build, evaluate, and compare advanced regression models (e.g., Linear Regression, Random Forest, XGBoost) to forecast future sales and income.
-- **Key Metrics & KPIs:**  
-  Quantify, visualize, and interpret business performance, highlighting monthly and weekly trends.
-- **Reproducible Jupyter Notebook:**  
-  All code and outputs are documented for clarity and easy reviewer navigation.
-- **Business Recommendations:**  
-  Data-driven recommendations to boost revenue and optimize operational strategies.
+## Quick start
 
-## 📊 Main Results
-
-| Task                                 | Outcome (example)               |
-|-------------------------------------- |---------------------------------|
-| Data Cleaning & EDA                  | Identified top sales months, products, and peak hours |
-| Best Model (Regression)               | (Insert best-performing model & accuracy here) |
-| Revenue Forecast for Next Period      | (Insert forecast result here)   |
-| Insights & Actions                    | Detailed recommendations for stock and marketing |
-
-## 🔍 How to Use This Project
-
-1. **Clone this repository:**
-   ```bash
-   git clone https://github.com/samdrzpolsk26/Analisis-de-ventas-y-prediccion-de-ingresos.git
-   cd Analisis-de-ventas-y-prediccion-de-ingresos
-   ```
-2. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. **Open and run the Jupyter Notebook:**
-   ```bash
-   jupyter notebook analisis_ventas_prediccion_ingresos.ipynb
-   ```
-
-**Folder Structure**
-```
-Analisis-de-ventas-y-prediccion-de-ingresos/
-│
-├── data/                 # Raw dataset and cleaned data
-├── notebooks/            # Main analysis (Jupyter Notebook)
-├── src/                  # Model scripts and utilities
-├── results/              # Figures, tables, and forecasts
-├── requirements.txt      # Python dependencies
-└── README.md
+```bash
+git clone https://github.com/samdrzpolsk26/sales-forecasting-analytics.git
+cd sales-forecasting-analytics
+jupyter notebook "Prediccion de ingresos.ipynb"
 ```
 
-## 🌟 Project Highlights
+## Stack
 
-- **Full EDA:** Visual analysis of sales by month, week, and product, with interactive plots for fast interpretation.
-- **Feature Engineering:** Transform raw sales data (date, amount, quantity) into informative predictors and trend signals.
-- **Model Selection & Evaluation:** Compare classic ML algorithms and select the model with optimal accuracy.
-- **Time Series & Predictive Insight:** Leverage time patterns to generate next-period revenue predictions.
-- **Business-Ready Takeaways:** Insights to improve inventory management, marketing strategy, and customer targeting.
+Python · Jupyter · pandas · scikit-learn · XGBoost · matplotlib / seaborn
 
-## 🧠 Business Applications
+## Hire me
 
-- **Retail Planning:** Anticipate sales peaks and avoid stockouts.
-- **Marketing Optimization:** Focus campaigns during high-impact periods.
-- **Revenue Strategy:** Predict and adapt to consumer demand for more resilient business operations.
+Want this on your sales data — forecast, KPI dashboard in Power BI and a plain-English action list? **Packages from 150 USD on Fiverr:** https://www.fiverr.com/samrdzv1/design-clean-and-interactive-power-bi-dashboards-for-your-business
 
-## 📈 Example Visualizations
-
-Bar and line charts to:
-- Show sales evolution by month and week
-- Compare actual vs predicted revenues
-- Identify top-selling products and peak times
-
-*(All visuals can be found and explored in the notebook.)*
-
-## 🎯 Why Recruiters Should Pay Attention
-
-- **Clarity in Analysis:** Every code section is commented and explained, ideal for both technical and business reviewers.
-- **Real Business Value:** Focus on KPIs and tangible actions derived from data insight.
-- **End-to-End Pipeline:** Demonstrates skills from data cleaning to actionable results.
-- **Ready for Production:** Modularity and reproducibility for easy adaptation to any retail store or e-commerce operation.
-
-## 📝 About the Author
-
-**Angel Samuel Rodriguez Perez**  
-Mechatronics studies | Data & AI automation
-[LinkedIn](https://www.linkedin.com/in/angel-samuel-rodriguez-perez-ab495b158/)  
-[GitHub](https://github.com/samdrzpolsk26)
-
-## 📜 Credits & License
-
-- Dataset: (Specify source if public or anonymized example)
-- MIT License
+— Samuel Rodriguez · Mechatronics studies | Data & AI automation · Kraków, remote worldwide
