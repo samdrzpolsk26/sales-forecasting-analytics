@@ -91,7 +91,7 @@ Bar and line charts to:
 ## 📝 About the Author
 
 **Angel Samuel Rodriguez Perez**  
-Mechatronics Engineer | AI & Data Science Specialist  
+Mechatronics studies | Data & AI automation
 [LinkedIn](https://www.linkedin.com/in/angel-samuel-rodriguez-perez-ab495b158/)  
 [GitHub](https://github.com/samdrzpolsk26)
 
